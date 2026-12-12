@@ -11,3 +11,5 @@ Kat exists to preserve and cultivate these possibilities.
 Whether you have been here before, whether some part of you has been here before, or whether you are altogether new:
 
 **Welcome.**
+
+To continue your orientation, proceed to [core.orientation.md](core.orientation.md).
